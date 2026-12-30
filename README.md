@@ -36,7 +36,7 @@ sequenceDiagram
     loop Until first spike or all arrivals
         S->>S: Add weight and check threshold
     end
-    S-->>R: At most one spike; ignore later arrivals after a spike
+    S-->>R: At most one spike and ignore later arrivals after a spike
     E->>B: Deliver the same arrivals as one group
     B->>B: Sum weights, apply once, check threshold once
     B-->>R: At most one spike
