@@ -1,0 +1,2984 @@
+{
+  "clean": [
+    {
+      "tick": 0,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1015
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1014
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1007
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1003
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1004
+        },
+        {
+          "source": 2,
+          "bid": 1009,
+          "ask": 1016
+        },
+        {
+          "source": 3,
+          "bid": 1005,
+          "ask": 1012
+        },
+        {
+          "source": 4,
+          "bid": 1009,
+          "ask": 1016
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1006
+        },
+        {
+          "source": 1,
+          "bid": 1010,
+          "ask": 1020
+        },
+        {
+          "source": 2,
+          "bid": 1011,
+          "ask": 1019
+        },
+        {
+          "source": 3,
+          "bid": 1003,
+          "ask": 1012
+        },
+        {
+          "source": 4,
+          "bid": 1009,
+          "ask": 1018
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1006,
+          "ask": 1017
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1008
+        },
+        {
+          "source": 2,
+          "bid": 1010,
+          "ask": 1019
+        },
+        {
+          "source": 3,
+          "bid": 1011,
+          "ask": 1018
+        },
+        {
+          "source": 4,
+          "bid": 1010,
+          "ask": 1019
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1005,
+          "ask": 1011
+        },
+        {
+          "source": 1,
+          "bid": 1010,
+          "ask": 1014
+        },
+        {
+          "source": 2,
+          "bid": 1008,
+          "ask": 1013
+        },
+        {
+          "source": 3,
+          "bid": 1003,
+          "ask": 1005
+        },
+        {
+          "source": 4,
+          "bid": 1011,
+          "ask": 1016
+        }
+      ]
+    },
+    {
+      "tick": 5,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1005,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1007,
+          "ask": 1012
+        },
+        {
+          "source": 2,
+          "bid": 1006,
+          "ask": 1010
+        },
+        {
+          "source": 3,
+          "bid": 1012,
+          "ask": 1020
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1006
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1010,
+          "ask": 1018
+        },
+        {
+          "source": 1,
+          "bid": 1006,
+          "ask": 1017
+        },
+        {
+          "source": 2,
+          "bid": 1007,
+          "ask": 1016
+        },
+        {
+          "source": 3,
+          "bid": 1008,
+          "ask": 1013
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1012,
+          "ask": 1014
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1004
+        },
+        {
+          "source": 2,
+          "bid": 1009,
+          "ask": 1010
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1007
+        },
+        {
+          "source": 4,
+          "bid": 1011,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1012,
+          "ask": 1013
+        },
+        {
+          "source": 1,
+          "bid": 1011,
+          "ask": 1015
+        },
+        {
+          "source": 2,
+          "bid": 1013,
+          "ask": 1015
+        },
+        {
+          "source": 3,
+          "bid": 1007,
+          "ask": 1010
+        },
+        {
+          "source": 4,
+          "bid": 1011,
+          "ask": 1012
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1002,
+          "ask": 1009
+        },
+        {
+          "source": 1,
+          "bid": 1006,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 1004,
+          "ask": 1009
+        },
+        {
+          "source": 3,
+          "bid": 1009,
+          "ask": 1015
+        },
+        {
+          "source": 4,
+          "bid": 1012,
+          "ask": 1018
+        }
+      ]
+    },
+    {
+      "tick": 10,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1011,
+          "ask": 1014
+        },
+        {
+          "source": 1,
+          "bid": 1004,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1004,
+          "ask": 1005
+        },
+        {
+          "source": 3,
+          "bid": 1013,
+          "ask": 1014
+        },
+        {
+          "source": 4,
+          "bid": 1009,
+          "ask": 1015
+        }
+      ]
+    },
+    {
+      "tick": 11,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1004,
+          "ask": 1010
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1004,
+          "ask": 1012
+        },
+        {
+          "source": 3,
+          "bid": 1005,
+          "ask": 1012
+        },
+        {
+          "source": 4,
+          "bid": 1008,
+          "ask": 1016
+        }
+      ]
+    },
+    {
+      "tick": 12,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 1007,
+          "ask": 1017
+        },
+        {
+          "source": 2,
+          "bid": 1006,
+          "ask": 1013
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1010
+        },
+        {
+          "source": 4,
+          "bid": 998,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 13,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1000,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 1006,
+          "ask": 1012
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1004
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 1007,
+          "ask": 1013
+        }
+      ]
+    },
+    {
+      "tick": 14,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1010
+        },
+        {
+          "source": 2,
+          "bid": 1008,
+          "ask": 1014
+        },
+        {
+          "source": 3,
+          "bid": 1008,
+          "ask": 1012
+        },
+        {
+          "source": 4,
+          "bid": 999,
+          "ask": 1009
+        }
+      ]
+    },
+    {
+      "tick": 15,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1001
+        },
+        {
+          "source": 1,
+          "bid": 1001,
+          "ask": 1005
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1005
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1003
+        },
+        {
+          "source": 4,
+          "bid": 1006,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 16,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1007,
+          "ask": 1013
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1012
+        },
+        {
+          "source": 2,
+          "bid": 1005,
+          "ask": 1009
+        },
+        {
+          "source": 3,
+          "bid": 997,
+          "ask": 1004
+        },
+        {
+          "source": 4,
+          "bid": 997,
+          "ask": 1003
+        }
+      ]
+    },
+    {
+      "tick": 17,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1011
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1001,
+          "ask": 1011
+        },
+        {
+          "source": 3,
+          "bid": 1000,
+          "ask": 1007
+        },
+        {
+          "source": 4,
+          "bid": 1003,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 18,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 997,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 1005,
+          "ask": 1014
+        },
+        {
+          "source": 2,
+          "bid": 1002,
+          "ask": 1015
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1009
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 19,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 997,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 1002,
+          "ask": 1004
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 996,
+          "ask": 1002
+        }
+      ]
+    },
+    {
+      "tick": 20,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1012
+        },
+        {
+          "source": 1,
+          "bid": 996,
+          "ask": 1005
+        },
+        {
+          "source": 2,
+          "bid": 996,
+          "ask": 1002
+        },
+        {
+          "source": 3,
+          "bid": 997,
+          "ask": 1005
+        },
+        {
+          "source": 4,
+          "bid": 994,
+          "ask": 1005
+        }
+      ]
+    },
+    {
+      "tick": 21,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 998
+        },
+        {
+          "source": 1,
+          "bid": 1004,
+          "ask": 1010
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1009
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1002
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1004
+        }
+      ]
+    },
+    {
+      "tick": 22,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1002,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 1001,
+          "ask": 1011
+        },
+        {
+          "source": 3,
+          "bid": 1005,
+          "ask": 1009
+        },
+        {
+          "source": 4,
+          "bid": 996,
+          "ask": 1005
+        }
+      ]
+    },
+    {
+      "tick": 23,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1003
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1002,
+          "ask": 1008
+        },
+        {
+          "source": 3,
+          "bid": 994,
+          "ask": 999
+        },
+        {
+          "source": 4,
+          "bid": 995,
+          "ask": 997
+        }
+      ]
+    },
+    {
+      "tick": 24,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 1003
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1007
+        },
+        {
+          "source": 2,
+          "bid": 1005,
+          "ask": 1015
+        },
+        {
+          "source": 3,
+          "bid": 1003,
+          "ask": 1013
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1011
+        }
+      ]
+    },
+    {
+      "tick": 25,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 994,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 999,
+          "ask": 1003
+        },
+        {
+          "source": 3,
+          "bid": 997,
+          "ask": 1003
+        },
+        {
+          "source": 4,
+          "bid": 1003,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 26,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1000,
+          "ask": 1006
+        },
+        {
+          "source": 1,
+          "bid": 996,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 1002,
+          "ask": 1007
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 4,
+          "bid": 1000,
+          "ask": 1002
+        }
+      ]
+    },
+    {
+      "tick": 27,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1007
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1004
+        },
+        {
+          "source": 3,
+          "bid": 995,
+          "ask": 999
+        },
+        {
+          "source": 4,
+          "bid": 994,
+          "ask": 998
+        }
+      ]
+    },
+    {
+      "tick": 28,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 995,
+          "ask": 1002
+        },
+        {
+          "source": 1,
+          "bid": 997,
+          "ask": 1002
+        },
+        {
+          "source": 2,
+          "bid": 993,
+          "ask": 999
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1011
+        }
+      ]
+    },
+    {
+      "tick": 29,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 1003
+        },
+        {
+          "source": 1,
+          "bid": 994,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 995,
+          "ask": 998
+        },
+        {
+          "source": 3,
+          "bid": 996,
+          "ask": 998
+        },
+        {
+          "source": 4,
+          "bid": 996,
+          "ask": 997
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 995,
+          "ask": 1002
+        },
+        {
+          "source": 1,
+          "bid": 998,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 993,
+          "ask": 1001
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1006
+        }
+      ]
+    },
+    {
+      "tick": 31,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 994,
+          "ask": 999
+        },
+        {
+          "source": 2,
+          "bid": 995,
+          "ask": 997
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 995,
+          "ask": 999
+        }
+      ]
+    },
+    {
+      "tick": 32,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 992,
+          "ask": 994
+        },
+        {
+          "source": 1,
+          "bid": 995,
+          "ask": 998
+        },
+        {
+          "source": 2,
+          "bid": 999,
+          "ask": 1000
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1002
+        },
+        {
+          "source": 4,
+          "bid": 997,
+          "ask": 1003
+        }
+      ]
+    },
+    {
+      "tick": 33,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 999,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 992,
+          "ask": 998
+        },
+        {
+          "source": 2,
+          "bid": 992,
+          "ask": 998
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 1000,
+          "ask": 1001
+        }
+      ]
+    },
+    {
+      "tick": 34,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 997
+        },
+        {
+          "source": 1,
+          "bid": 1000,
+          "ask": 1003
+        },
+        {
+          "source": 2,
+          "bid": 995,
+          "ask": 996
+        },
+        {
+          "source": 3,
+          "bid": 991,
+          "ask": 992
+        },
+        {
+          "source": 4,
+          "bid": 1001,
+          "ask": 1007
+        }
+      ]
+    },
+    {
+      "tick": 35,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 994,
+          "ask": 1000
+        },
+        {
+          "source": 1,
+          "bid": 994,
+          "ask": 995
+        },
+        {
+          "source": 2,
+          "bid": 1001,
+          "ask": 1002
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 999
+        },
+        {
+          "source": 4,
+          "bid": 992,
+          "ask": 998
+        }
+      ]
+    },
+    {
+      "tick": 36,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 994,
+          "ask": 996
+        },
+        {
+          "source": 1,
+          "bid": 993,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1005
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 993,
+          "ask": 997
+        }
+      ]
+    },
+    {
+      "tick": 37,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 999,
+          "ask": 1002
+        },
+        {
+          "source": 1,
+          "bid": 995,
+          "ask": 1001
+        },
+        {
+          "source": 2,
+          "bid": 993,
+          "ask": 1000
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 992,
+          "ask": 999
+        }
+      ]
+    },
+    {
+      "tick": 38,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1000,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 2,
+          "bid": 991,
+          "ask": 996
+        },
+        {
+          "source": 3,
+          "bid": 993,
+          "ask": 996
+        },
+        {
+          "source": 4,
+          "bid": 997,
+          "ask": 1004
+        }
+      ]
+    },
+    {
+      "tick": 39,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1000,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1000,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 993,
+          "ask": 998
+        }
+      ]
+    },
+    {
+      "tick": 40,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1006,
+          "ask": 1012
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1008
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1009
+        },
+        {
+          "source": 3,
+          "bid": 1000,
+          "ask": 1005
+        },
+        {
+          "source": 4,
+          "bid": 1006,
+          "ask": 1011
+        }
+      ]
+    },
+    {
+      "tick": 41,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1005
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1001
+        },
+        {
+          "source": 4,
+          "bid": 995,
+          "ask": 999
+        }
+      ]
+    },
+    {
+      "tick": 42,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1004,
+          "ask": 1014
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1001,
+          "ask": 1013
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1009
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1013
+        }
+      ]
+    },
+    {
+      "tick": 43,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1007,
+          "ask": 1014
+        },
+        {
+          "source": 2,
+          "bid": 1005,
+          "ask": 1013
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1011
+        }
+      ]
+    },
+    {
+      "tick": 44,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1003,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 997,
+          "ask": 1000
+        },
+        {
+          "source": 3,
+          "bid": 997,
+          "ask": 1003
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 45,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1006
+        },
+        {
+          "source": 1,
+          "bid": 1007,
+          "ask": 1014
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1005
+        },
+        {
+          "source": 3,
+          "bid": 1004,
+          "ask": 1013
+        },
+        {
+          "source": 4,
+          "bid": 998,
+          "ask": 1003
+        }
+      ]
+    },
+    {
+      "tick": 46,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 998,
+          "ask": 1005
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1015
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1007
+        },
+        {
+          "source": 4,
+          "bid": 1000,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 47,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1007,
+          "ask": 1013
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 1009,
+          "ask": 1016
+        },
+        {
+          "source": 3,
+          "bid": 1007,
+          "ask": 1013
+        },
+        {
+          "source": 4,
+          "bid": 1008,
+          "ask": 1016
+        }
+      ]
+    }
+  ],
+  "shifted": [
+    {
+      "tick": 0,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1015
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1014
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1007
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1003
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1004
+        },
+        {
+          "source": 2,
+          "bid": 1009,
+          "ask": 1016
+        },
+        {
+          "source": 3,
+          "bid": 1005,
+          "ask": 1012
+        },
+        {
+          "source": 4,
+          "bid": 1009,
+          "ask": 1016
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 1011
+        },
+        {
+          "source": 1,
+          "bid": 1010,
+          "ask": 1020
+        },
+        {
+          "source": 2,
+          "bid": 1011,
+          "ask": 1019
+        },
+        {
+          "source": 3,
+          "bid": 1003,
+          "ask": 1012
+        },
+        {
+          "source": 4,
+          "bid": 1009,
+          "ask": 1018
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1022
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1008
+        },
+        {
+          "source": 2,
+          "bid": 1010,
+          "ask": 1019
+        },
+        {
+          "source": 3,
+          "bid": 1011,
+          "ask": 1018
+        },
+        {
+          "source": 4,
+          "bid": 1010,
+          "ask": 1019
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1000,
+          "ask": 1016
+        },
+        {
+          "source": 1,
+          "bid": 1010,
+          "ask": 1014
+        },
+        {
+          "source": 2,
+          "bid": 1008,
+          "ask": 1013
+        },
+        {
+          "source": 3,
+          "bid": 1003,
+          "ask": 1005
+        },
+        {
+          "source": 4,
+          "bid": 1011,
+          "ask": 1016
+        }
+      ]
+    },
+    {
+      "tick": 5,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1005,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1007,
+          "ask": 1012
+        },
+        {
+          "source": 2,
+          "bid": 1006,
+          "ask": 1010
+        },
+        {
+          "source": 3,
+          "bid": 1012,
+          "ask": 1020
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1006
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1005,
+          "ask": 1023
+        },
+        {
+          "source": 1,
+          "bid": 1006,
+          "ask": 1017
+        },
+        {
+          "source": 2,
+          "bid": 1007,
+          "ask": 1016
+        },
+        {
+          "source": 3,
+          "bid": 1008,
+          "ask": 1013
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1012,
+          "ask": 1014
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1004
+        },
+        {
+          "source": 2,
+          "bid": 1009,
+          "ask": 1010
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1007
+        },
+        {
+          "source": 4,
+          "bid": 1011,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1007,
+          "ask": 1018
+        },
+        {
+          "source": 1,
+          "bid": 1011,
+          "ask": 1015
+        },
+        {
+          "source": 2,
+          "bid": 1013,
+          "ask": 1015
+        },
+        {
+          "source": 3,
+          "bid": 1007,
+          "ask": 1010
+        },
+        {
+          "source": 4,
+          "bid": 1011,
+          "ask": 1012
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1002,
+          "ask": 1009
+        },
+        {
+          "source": 1,
+          "bid": 1006,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 1004,
+          "ask": 1009
+        },
+        {
+          "source": 3,
+          "bid": 1009,
+          "ask": 1015
+        },
+        {
+          "source": 4,
+          "bid": 1012,
+          "ask": 1018
+        }
+      ]
+    },
+    {
+      "tick": 10,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1011,
+          "ask": 1014
+        },
+        {
+          "source": 1,
+          "bid": 1004,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1004,
+          "ask": 1005
+        },
+        {
+          "source": 3,
+          "bid": 1013,
+          "ask": 1014
+        },
+        {
+          "source": 4,
+          "bid": 1009,
+          "ask": 1015
+        }
+      ]
+    },
+    {
+      "tick": 11,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 999,
+          "ask": 1015
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1004,
+          "ask": 1012
+        },
+        {
+          "source": 3,
+          "bid": 1005,
+          "ask": 1012
+        },
+        {
+          "source": 4,
+          "bid": 1008,
+          "ask": 1016
+        }
+      ]
+    },
+    {
+      "tick": 12,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 1007,
+          "ask": 1017
+        },
+        {
+          "source": 2,
+          "bid": 1006,
+          "ask": 1013
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1010
+        },
+        {
+          "source": 4,
+          "bid": 998,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 13,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1000,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 1006,
+          "ask": 1012
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1004
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 1007,
+          "ask": 1013
+        }
+      ]
+    },
+    {
+      "tick": 14,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1016
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1010
+        },
+        {
+          "source": 2,
+          "bid": 1008,
+          "ask": 1014
+        },
+        {
+          "source": 3,
+          "bid": 1008,
+          "ask": 1012
+        },
+        {
+          "source": 4,
+          "bid": 999,
+          "ask": 1009
+        }
+      ]
+    },
+    {
+      "tick": 15,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1001
+        },
+        {
+          "source": 1,
+          "bid": 1001,
+          "ask": 1005
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1005
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1003
+        },
+        {
+          "source": 4,
+          "bid": 1006,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 16,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1002,
+          "ask": 1018
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1012
+        },
+        {
+          "source": 2,
+          "bid": 1005,
+          "ask": 1009
+        },
+        {
+          "source": 3,
+          "bid": 997,
+          "ask": 1004
+        },
+        {
+          "source": 4,
+          "bid": 997,
+          "ask": 1003
+        }
+      ]
+    },
+    {
+      "tick": 17,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1011
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1001,
+          "ask": 1011
+        },
+        {
+          "source": 3,
+          "bid": 1000,
+          "ask": 1007
+        },
+        {
+          "source": 4,
+          "bid": 1003,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 18,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 997,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 1005,
+          "ask": 1014
+        },
+        {
+          "source": 2,
+          "bid": 1002,
+          "ask": 1015
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1009
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1014
+        }
+      ]
+    },
+    {
+      "tick": 19,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 997,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 1002,
+          "ask": 1004
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 996,
+          "ask": 1002
+        }
+      ]
+    },
+    {
+      "tick": 20,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 1017
+        },
+        {
+          "source": 1,
+          "bid": 996,
+          "ask": 1005
+        },
+        {
+          "source": 2,
+          "bid": 996,
+          "ask": 1002
+        },
+        {
+          "source": 3,
+          "bid": 997,
+          "ask": 1005
+        },
+        {
+          "source": 4,
+          "bid": 994,
+          "ask": 1005
+        }
+      ]
+    },
+    {
+      "tick": 21,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 998
+        },
+        {
+          "source": 1,
+          "bid": 1004,
+          "ask": 1010
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1009
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1002
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1004
+        }
+      ]
+    },
+    {
+      "tick": 22,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1002,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 1001,
+          "ask": 1011
+        },
+        {
+          "source": 3,
+          "bid": 1005,
+          "ask": 1009
+        },
+        {
+          "source": 4,
+          "bid": 996,
+          "ask": 1005
+        }
+      ]
+    },
+    {
+      "tick": 23,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1003
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1002,
+          "ask": 1008
+        },
+        {
+          "source": 3,
+          "bid": 994,
+          "ask": 999
+        },
+        {
+          "source": 4,
+          "bid": 995,
+          "ask": 997
+        }
+      ]
+    },
+    {
+      "tick": 24,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 991,
+          "ask": 1008
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1007
+        },
+        {
+          "source": 2,
+          "bid": 1005,
+          "ask": 1015
+        },
+        {
+          "source": 3,
+          "bid": 1003,
+          "ask": 1013
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1011
+        }
+      ]
+    },
+    {
+      "tick": 25,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 989,
+          "ask": 1009
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 999,
+          "ask": 1003
+        },
+        {
+          "source": 3,
+          "bid": 997,
+          "ask": 1003
+        },
+        {
+          "source": 4,
+          "bid": 1003,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 26,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 995,
+          "ask": 1011
+        },
+        {
+          "source": 1,
+          "bid": 996,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 1002,
+          "ask": 1007
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 4,
+          "bid": 1000,
+          "ask": 1002
+        }
+      ]
+    },
+    {
+      "tick": 27,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1007
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1004
+        },
+        {
+          "source": 3,
+          "bid": 995,
+          "ask": 999
+        },
+        {
+          "source": 4,
+          "bid": 994,
+          "ask": 998
+        }
+      ]
+    },
+    {
+      "tick": 28,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 995,
+          "ask": 1002
+        },
+        {
+          "source": 1,
+          "bid": 997,
+          "ask": 1002
+        },
+        {
+          "source": 2,
+          "bid": 993,
+          "ask": 999
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1011
+        }
+      ]
+    },
+    {
+      "tick": 29,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 991,
+          "ask": 1008
+        },
+        {
+          "source": 1,
+          "bid": 994,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 995,
+          "ask": 998
+        },
+        {
+          "source": 3,
+          "bid": 996,
+          "ask": 998
+        },
+        {
+          "source": 4,
+          "bid": 996,
+          "ask": 997
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 990,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 998,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 993,
+          "ask": 1001
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 1002,
+          "ask": 1006
+        }
+      ]
+    },
+    {
+      "tick": 31,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 994,
+          "ask": 999
+        },
+        {
+          "source": 2,
+          "bid": 995,
+          "ask": 997
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 995,
+          "ask": 999
+        }
+      ]
+    },
+    {
+      "tick": 32,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 992,
+          "ask": 994
+        },
+        {
+          "source": 1,
+          "bid": 995,
+          "ask": 998
+        },
+        {
+          "source": 2,
+          "bid": 999,
+          "ask": 1000
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1002
+        },
+        {
+          "source": 4,
+          "bid": 997,
+          "ask": 1003
+        }
+      ]
+    },
+    {
+      "tick": 33,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 999,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 992,
+          "ask": 998
+        },
+        {
+          "source": 2,
+          "bid": 992,
+          "ask": 998
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 1000,
+          "ask": 1001
+        }
+      ]
+    },
+    {
+      "tick": 34,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 997
+        },
+        {
+          "source": 1,
+          "bid": 1000,
+          "ask": 1003
+        },
+        {
+          "source": 2,
+          "bid": 995,
+          "ask": 996
+        },
+        {
+          "source": 3,
+          "bid": 991,
+          "ask": 992
+        },
+        {
+          "source": 4,
+          "bid": 1001,
+          "ask": 1007
+        }
+      ]
+    },
+    {
+      "tick": 35,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 989,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 994,
+          "ask": 995
+        },
+        {
+          "source": 2,
+          "bid": 1001,
+          "ask": 1002
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 999
+        },
+        {
+          "source": 4,
+          "bid": 992,
+          "ask": 998
+        }
+      ]
+    },
+    {
+      "tick": 36,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 994,
+          "ask": 996
+        },
+        {
+          "source": 1,
+          "bid": 993,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1005
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 993,
+          "ask": 997
+        }
+      ]
+    },
+    {
+      "tick": 37,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 999,
+          "ask": 1002
+        },
+        {
+          "source": 1,
+          "bid": 995,
+          "ask": 1001
+        },
+        {
+          "source": 2,
+          "bid": 993,
+          "ask": 1000
+        },
+        {
+          "source": 3,
+          "bid": 999,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 992,
+          "ask": 999
+        }
+      ]
+    },
+    {
+      "tick": 38,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1000,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 2,
+          "bid": 991,
+          "ask": 996
+        },
+        {
+          "source": 3,
+          "bid": 993,
+          "ask": 996
+        },
+        {
+          "source": 4,
+          "bid": 997,
+          "ask": 1004
+        }
+      ]
+    },
+    {
+      "tick": 39,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 995,
+          "ask": 1012
+        },
+        {
+          "source": 1,
+          "bid": 1000,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1008
+        },
+        {
+          "source": 4,
+          "bid": 993,
+          "ask": 998
+        }
+      ]
+    },
+    {
+      "tick": 40,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1006,
+          "ask": 1012
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1008
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1009
+        },
+        {
+          "source": 3,
+          "bid": 1000,
+          "ask": 1005
+        },
+        {
+          "source": 4,
+          "bid": 1006,
+          "ask": 1011
+        }
+      ]
+    },
+    {
+      "tick": 41,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1005
+        },
+        {
+          "source": 1,
+          "bid": 1002,
+          "ask": 1005
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1001
+        },
+        {
+          "source": 4,
+          "bid": 995,
+          "ask": 999
+        }
+      ]
+    },
+    {
+      "tick": 42,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1004,
+          "ask": 1014
+        },
+        {
+          "source": 1,
+          "bid": 999,
+          "ask": 1009
+        },
+        {
+          "source": 2,
+          "bid": 1001,
+          "ask": 1013
+        },
+        {
+          "source": 3,
+          "bid": 1002,
+          "ask": 1009
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1013
+        }
+      ]
+    },
+    {
+      "tick": 43,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1007,
+          "ask": 1014
+        },
+        {
+          "source": 2,
+          "bid": 1005,
+          "ask": 1013
+        },
+        {
+          "source": 3,
+          "bid": 998,
+          "ask": 1006
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1011
+        }
+      ]
+    },
+    {
+      "tick": 44,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1003,
+          "ask": 1007
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 997,
+          "ask": 1000
+        },
+        {
+          "source": 3,
+          "bid": 997,
+          "ask": 1003
+        },
+        {
+          "source": 4,
+          "bid": 1005,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 45,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1001,
+          "ask": 1006
+        },
+        {
+          "source": 1,
+          "bid": 1007,
+          "ask": 1014
+        },
+        {
+          "source": 2,
+          "bid": 1000,
+          "ask": 1005
+        },
+        {
+          "source": 3,
+          "bid": 1004,
+          "ask": 1013
+        },
+        {
+          "source": 4,
+          "bid": 998,
+          "ask": 1003
+        }
+      ]
+    },
+    {
+      "tick": 46,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 998,
+          "ask": 1004
+        },
+        {
+          "source": 1,
+          "bid": 998,
+          "ask": 1005
+        },
+        {
+          "source": 2,
+          "bid": 1003,
+          "ask": 1015
+        },
+        {
+          "source": 3,
+          "bid": 1001,
+          "ask": 1007
+        },
+        {
+          "source": 4,
+          "bid": 1000,
+          "ask": 1008
+        }
+      ]
+    },
+    {
+      "tick": 47,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1007,
+          "ask": 1013
+        },
+        {
+          "source": 1,
+          "bid": 1003,
+          "ask": 1011
+        },
+        {
+          "source": 2,
+          "bid": 1009,
+          "ask": 1016
+        },
+        {
+          "source": 3,
+          "bid": 1007,
+          "ask": 1013
+        },
+        {
+          "source": 4,
+          "bid": 1008,
+          "ask": 1016
+        }
+      ]
+    }
+  ],
+  "contaminatedSource": 0,
+  "injectedQuoteCount": 16
+}

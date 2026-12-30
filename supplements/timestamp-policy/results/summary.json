@@ -1,0 +1,734 @@
+{
+  "config": {
+    "seeds": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026,
+      2027,
+      2028,
+      2029,
+      2030,
+      2031
+    ],
+    "ticks": 48,
+    "sources": 5,
+    "orders": 130,
+    "orderKinds": {
+      "fixed": 120,
+      "spreadSorted": 2,
+      "varying": 8
+    },
+    "scoreEpsilon": 1e-12,
+    "contamination": {
+      "probability": 0.25,
+      "oneSourcePerSeed": "seed % 5",
+      "symmetricSpreadIncrease": 10,
+      "labelIndependent": true
+    }
+  },
+  "detector": {
+    "weights": [
+      -4.76452070427291,
+      10.220357115641399,
+      0.07245858317008698
+    ],
+    "frozen": true,
+    "trainingPerformedHere": false,
+    "source": "prior private Event Order Reliability Lab summary SHA256 89229be054de6e3bb6809c90504c0b6eb1da9fe321685b009915d8a634598398"
+  },
+  "controls": {
+    "checkedOrders": 8320,
+    "checkedTimestampGroups": 399360,
+    "checkedEvents": 1996800,
+    "uniqueEventsPerCondition": 7680,
+    "changedQuoteCount": 391,
+    "cleanMeanWidthDispersion": 4.333984375,
+    "shiftedMeanWidthDispersion": 6.304036458333333
+  },
+  "canonicalDirections": {
+    "clean": {
+      "scoreChanges": 1536,
+      "alertChanges": 233,
+      "timestamps": 1536
+    },
+    "shifted": {
+      "scoreChanges": 1536,
+      "alertChanges": 328,
+      "timestamps": 1536
+    }
+  },
+  "policies": {
+    "row-arrival": {
+      "clean": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 193,
+          "tn": 1142,
+          "fp": 74,
+          "fn": 127,
+          "brierSum": 140.81561637759057,
+          "agreement": 0.869140625,
+          "recall": 0.603125,
+          "falsePositiveRate": 0.06085526315789474,
+          "brier": 0.09167683357916052
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 4128,
+          "alertDivergent": 3392,
+          "maxScoreDelta": 0.6458378492206116,
+          "meanScoreDelta": 0.11728934351765297,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 3808,
+              "alertDivergent": 3072
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 32,
+              "alertDivergent": 32
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 32,
+              "alertDivergent": 32
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 256,
+              "alertDivergent": 256
+            }
+          }
+        }
+      },
+      "shifted": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 198,
+          "tn": 1095,
+          "fp": 121,
+          "fn": 122,
+          "brierSum": 178.7871443698243,
+          "agreement": 0.841796875,
+          "recall": 0.61875,
+          "falsePositiveRate": 0.09950657894736842,
+          "brier": 0.11639788044910436
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 4128,
+          "alertDivergent": 3392,
+          "maxScoreDelta": 0.9667138299859698,
+          "meanScoreDelta": 0.15816472270336313,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 3808,
+              "alertDivergent": 3072
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 32,
+              "alertDivergent": 32
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 32,
+              "alertDivergent": 32
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 256,
+              "alertDivergent": 256
+            }
+          }
+        }
+      },
+      "paired": {
+        "seeds": 32,
+        "meanAgreementDelta": -0.027343749999999997,
+        "meanBrierDelta": 0.024721046869943836,
+        "agreementWorse": 6,
+        "agreementBetter": 0,
+        "agreementEqual": 26,
+        "meanScoreDelta": 0.028289124564875586,
+        "alertChanges": 52
+      },
+      "canonicalDisagreementVsMean": {
+        "clean": {
+          "scoreChanges": 1536,
+          "alertChanges": 170
+        },
+        "shifted": {
+          "scoreChanges": 1536,
+          "alertChanges": 233
+        }
+      }
+    },
+    "row-canonical-asc": {
+      "clean": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 193,
+          "tn": 1142,
+          "fp": 74,
+          "fn": 127,
+          "brierSum": 140.81561637759057,
+          "agreement": 0.869140625,
+          "recall": 0.603125,
+          "falsePositiveRate": 0.06085526315789474,
+          "brier": 0.09167683357916052
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "shifted": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 198,
+          "tn": 1095,
+          "fp": 121,
+          "fn": 122,
+          "brierSum": 178.7871443698243,
+          "agreement": 0.841796875,
+          "recall": 0.61875,
+          "falsePositiveRate": 0.09950657894736842,
+          "brier": 0.11639788044910436
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "seeds": 32,
+        "meanAgreementDelta": -0.027343749999999997,
+        "meanBrierDelta": 0.024721046869943836,
+        "agreementWorse": 6,
+        "agreementBetter": 0,
+        "agreementEqual": 26,
+        "meanScoreDelta": 0.028289124564875586,
+        "alertChanges": 52
+      },
+      "canonicalDisagreementVsMean": {
+        "clean": {
+          "scoreChanges": 1536,
+          "alertChanges": 170
+        },
+        "shifted": {
+          "scoreChanges": 1536,
+          "alertChanges": 233
+        }
+      }
+    },
+    "row-canonical-desc": {
+      "clean": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 218,
+          "tn": 1146,
+          "fp": 70,
+          "fn": 102,
+          "brierSum": 130.24100587004938,
+          "agreement": 0.8880208333333334,
+          "recall": 0.68125,
+          "falsePositiveRate": 0.05756578947368421,
+          "brier": 0.08479232152998006
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "shifted": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 221,
+          "tn": 1076,
+          "fp": 140,
+          "fn": 99,
+          "brierSum": 186.83004187322214,
+          "agreement": 0.8444010416666666,
+          "recall": 0.690625,
+          "falsePositiveRate": 0.11513157894736842,
+          "brier": 0.12163414184454567
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "seeds": 32,
+        "meanAgreementDelta": -0.04361979166666666,
+        "meanBrierDelta": 0.03684182031456562,
+        "agreementWorse": 7,
+        "agreementBetter": 0,
+        "agreementEqual": 25,
+        "meanScoreDelta": 0.038513514111074815,
+        "alertChanges": 73
+      },
+      "canonicalDisagreementVsMean": {
+        "clean": {
+          "scoreChanges": 1536,
+          "alertChanges": 131
+        },
+        "shifted": {
+          "scoreChanges": 1536,
+          "alertChanges": 195
+        }
+      }
+    },
+    "batch-mean": {
+      "clean": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 234,
+          "tn": 1203,
+          "fp": 13,
+          "fn": 86,
+          "brierSum": 98.99251209184625,
+          "agreement": 0.935546875,
+          "recall": 0.73125,
+          "falsePositiveRate": 0.01069078947368421,
+          "brier": 0.06444825005979574
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "shifted": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 253,
+          "tn": 1151,
+          "fp": 65,
+          "fn": 67,
+          "brierSum": 116.1678908532885,
+          "agreement": 0.9140625,
+          "recall": 0.790625,
+          "falsePositiveRate": 0.05345394736842105,
+          "brier": 0.07563013727427637
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "seeds": 32,
+        "meanAgreementDelta": -0.021484375000000014,
+        "meanBrierDelta": 0.011181887214480636,
+        "agreementWorse": 20,
+        "agreementBetter": 6,
+        "agreementEqual": 6,
+        "meanScoreDelta": 0.03811004104451043,
+        "alertChanges": 71
+      },
+      "canonicalDisagreementVsMean": {
+        "clean": {
+          "scoreChanges": 0,
+          "alertChanges": 0
+        },
+        "shifted": {
+          "scoreChanges": 0,
+          "alertChanges": 0
+        }
+      }
+    },
+    "batch-median": {
+      "clean": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 227,
+          "tn": 1185,
+          "fp": 31,
+          "fn": 93,
+          "brierSum": 110.76761487244946,
+          "agreement": 0.9192708333333334,
+          "recall": 0.709375,
+          "falsePositiveRate": 0.02549342105263158,
+          "brier": 0.07211433259925094
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "shifted": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 233,
+          "tn": 1176,
+          "fp": 40,
+          "fn": 87,
+          "brierSum": 114.660164442692,
+          "agreement": 0.9173177083333334,
+          "recall": 0.728125,
+          "falsePositiveRate": 0.03289473684210526,
+          "brier": 0.07464854455904427
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "seeds": 32,
+        "meanAgreementDelta": -0.001953124999999993,
+        "meanBrierDelta": 0.002534211959793312,
+        "agreementWorse": 8,
+        "agreementBetter": 5,
+        "agreementEqual": 19,
+        "meanScoreDelta": 0.013018098068988616,
+        "alertChanges": 15
+      },
+      "canonicalDisagreementVsMean": {
+        "clean": {
+          "scoreChanges": 1374,
+          "alertChanges": 51
+        },
+        "shifted": {
+          "scoreChanges": 1399,
+          "alertChanges": 89
+        }
+      }
+    },
+    "batch-max": {
+      "clean": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 308,
+          "tn": 986,
+          "fp": 230,
+          "fn": 12,
+          "brierSum": 177.56909470864358,
+          "agreement": 0.8424479166666666,
+          "recall": 0.9625,
+          "falsePositiveRate": 0.18914473684210525,
+          "brier": 0.1156048793676065
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "shifted": {
+        "metrics": {
+          "rows": 1536,
+          "tp": 311,
+          "tn": 744,
+          "fp": 472,
+          "fn": 9,
+          "brierSum": 387.30378947189365,
+          "agreement": 0.6868489583333334,
+          "recall": 0.971875,
+          "falsePositiveRate": 0.3881578947368421,
+          "brier": 0.25215090460409745
+        },
+        "invariance": {
+          "comparisons": 4128,
+          "scoreDivergent": 0,
+          "alertDivergent": 0,
+          "maxScoreDelta": 0,
+          "meanScoreDelta": 0,
+          "byKind": {
+            "fixed": {
+              "comparisons": 3808,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-asc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "spread-desc": {
+              "comparisons": 32,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            },
+            "varying": {
+              "comparisons": 256,
+              "scoreDivergent": 0,
+              "alertDivergent": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "seeds": 32,
+        "meanAgreementDelta": -0.15559895833333331,
+        "meanBrierDelta": 0.13654602523649087,
+        "agreementWorse": 32,
+        "agreementBetter": 0,
+        "agreementEqual": 0,
+        "meanScoreDelta": 0.12823023477316797,
+        "alertChanges": 245
+      },
+      "canonicalDisagreementVsMean": {
+        "clean": {
+          "scoreChanges": 1534,
+          "alertChanges": 291
+        },
+        "shifted": {
+          "scoreChanges": 1536,
+          "alertChanges": 465
+        }
+      }
+    }
+  }
+}
