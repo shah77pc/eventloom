@@ -1,0 +1,1839 @@
+{
+  "neural": {
+    "neurons": 8,
+    "ticks": 36,
+    "initial": [
+      48,
+      50,
+      42,
+      53,
+      1,
+      25,
+      18,
+      6
+    ],
+    "threshold": [
+      108,
+      106,
+      104,
+      90,
+      111,
+      100,
+      102,
+      86
+    ],
+    "edges": [
+      {
+        "source": 0,
+        "target": 2,
+        "weight": -40,
+        "delay": 2
+      },
+      {
+        "source": 0,
+        "target": 6,
+        "weight": -40,
+        "delay": 2
+      },
+      {
+        "source": 1,
+        "target": 7,
+        "weight": -40,
+        "delay": 1
+      },
+      {
+        "source": 1,
+        "target": 3,
+        "weight": -65,
+        "delay": 3
+      },
+      {
+        "source": 2,
+        "target": 0,
+        "weight": 55,
+        "delay": 2
+      },
+      {
+        "source": 2,
+        "target": 1,
+        "weight": 30,
+        "delay": 3
+      },
+      {
+        "source": 3,
+        "target": 1,
+        "weight": -65,
+        "delay": 2
+      },
+      {
+        "source": 3,
+        "target": 7,
+        "weight": -40,
+        "delay": 1
+      },
+      {
+        "source": 4,
+        "target": 5,
+        "weight": -65,
+        "delay": 3
+      },
+      {
+        "source": 4,
+        "target": 1,
+        "weight": 75,
+        "delay": 3
+      },
+      {
+        "source": 5,
+        "target": 6,
+        "weight": 75,
+        "delay": 3
+      },
+      {
+        "source": 5,
+        "target": 6,
+        "weight": -65,
+        "delay": 2
+      },
+      {
+        "source": 6,
+        "target": 4,
+        "weight": 30,
+        "delay": 1
+      },
+      {
+        "source": 6,
+        "target": 2,
+        "weight": -65,
+        "delay": 3
+      },
+      {
+        "source": 7,
+        "target": 4,
+        "weight": 55,
+        "delay": 1
+      },
+      {
+        "source": 7,
+        "target": 5,
+        "weight": 30,
+        "delay": 1
+      }
+    ],
+    "external": [
+      {
+        "tick": 0,
+        "target": 5,
+        "weight": 65
+      },
+      {
+        "tick": 0,
+        "target": 5,
+        "weight": 20
+      },
+      {
+        "tick": 1,
+        "target": 3,
+        "weight": 95
+      },
+      {
+        "tick": 1,
+        "target": 1,
+        "weight": -80
+      },
+      {
+        "tick": 2,
+        "target": 5,
+        "weight": -80
+      },
+      {
+        "tick": 2,
+        "target": 5,
+        "weight": -45
+      },
+      {
+        "tick": 3,
+        "target": 6,
+        "weight": 95
+      },
+      {
+        "tick": 3,
+        "target": 4,
+        "weight": -80
+      },
+      {
+        "tick": 4,
+        "target": 2,
+        "weight": 20
+      },
+      {
+        "tick": 4,
+        "target": 1,
+        "weight": -80
+      },
+      {
+        "tick": 4,
+        "target": 2,
+        "weight": -80
+      },
+      {
+        "tick": 4,
+        "target": 0,
+        "weight": -80
+      },
+      {
+        "tick": 5,
+        "target": 7,
+        "weight": 95
+      },
+      {
+        "tick": 5,
+        "target": 0,
+        "weight": 65
+      },
+      {
+        "tick": 5,
+        "target": 7,
+        "weight": 65
+      },
+      {
+        "tick": 6,
+        "target": 1,
+        "weight": 40
+      },
+      {
+        "tick": 6,
+        "target": 3,
+        "weight": 95
+      },
+      {
+        "tick": 7,
+        "target": 3,
+        "weight": 20
+      },
+      {
+        "tick": 7,
+        "target": 7,
+        "weight": 40
+      },
+      {
+        "tick": 8,
+        "target": 6,
+        "weight": -80
+      },
+      {
+        "tick": 8,
+        "target": 1,
+        "weight": 95
+      },
+      {
+        "tick": 8,
+        "target": 3,
+        "weight": 65
+      },
+      {
+        "tick": 8,
+        "target": 3,
+        "weight": -45
+      },
+      {
+        "tick": 9,
+        "target": 7,
+        "weight": 95
+      },
+      {
+        "tick": 10,
+        "target": 4,
+        "weight": 20
+      },
+      {
+        "tick": 10,
+        "target": 5,
+        "weight": 20
+      },
+      {
+        "tick": 10,
+        "target": 7,
+        "weight": 40
+      },
+      {
+        "tick": 11,
+        "target": 1,
+        "weight": -80
+      },
+      {
+        "tick": 12,
+        "target": 5,
+        "weight": 65
+      },
+      {
+        "tick": 12,
+        "target": 6,
+        "weight": 95
+      },
+      {
+        "tick": 12,
+        "target": 0,
+        "weight": 95
+      },
+      {
+        "tick": 12,
+        "target": 0,
+        "weight": -45
+      },
+      {
+        "tick": 13,
+        "target": 2,
+        "weight": -80
+      },
+      {
+        "tick": 13,
+        "target": 3,
+        "weight": 95
+      },
+      {
+        "tick": 14,
+        "target": 6,
+        "weight": -80
+      },
+      {
+        "tick": 15,
+        "target": 7,
+        "weight": 20
+      },
+      {
+        "tick": 15,
+        "target": 3,
+        "weight": -80
+      },
+      {
+        "tick": 15,
+        "target": 4,
+        "weight": 40
+      },
+      {
+        "tick": 16,
+        "target": 7,
+        "weight": -80
+      },
+      {
+        "tick": 16,
+        "target": 3,
+        "weight": 95
+      },
+      {
+        "tick": 16,
+        "target": 7,
+        "weight": 95
+      },
+      {
+        "tick": 16,
+        "target": 4,
+        "weight": -80
+      },
+      {
+        "tick": 17,
+        "target": 1,
+        "weight": -80
+      },
+      {
+        "tick": 17,
+        "target": 2,
+        "weight": -80
+      },
+      {
+        "tick": 18,
+        "target": 3,
+        "weight": -45
+      },
+      {
+        "tick": 19,
+        "target": 7,
+        "weight": 65
+      },
+      {
+        "tick": 19,
+        "target": 6,
+        "weight": 65
+      },
+      {
+        "tick": 19,
+        "target": 4,
+        "weight": -45
+      },
+      {
+        "tick": 20,
+        "target": 6,
+        "weight": 20
+      },
+      {
+        "tick": 20,
+        "target": 0,
+        "weight": -80
+      },
+      {
+        "tick": 21,
+        "target": 1,
+        "weight": 40
+      },
+      {
+        "tick": 21,
+        "target": 7,
+        "weight": -45
+      },
+      {
+        "tick": 22,
+        "target": 0,
+        "weight": 40
+      },
+      {
+        "tick": 22,
+        "target": 1,
+        "weight": -45
+      },
+      {
+        "tick": 22,
+        "target": 3,
+        "weight": -80
+      },
+      {
+        "tick": 23,
+        "target": 1,
+        "weight": -80
+      },
+      {
+        "tick": 23,
+        "target": 7,
+        "weight": -80
+      },
+      {
+        "tick": 23,
+        "target": 4,
+        "weight": 65
+      },
+      {
+        "tick": 23,
+        "target": 5,
+        "weight": 40
+      },
+      {
+        "tick": 24,
+        "target": 6,
+        "weight": 40
+      },
+      {
+        "tick": 25,
+        "target": 6,
+        "weight": -45
+      },
+      {
+        "tick": 25,
+        "target": 5,
+        "weight": 20
+      },
+      {
+        "tick": 25,
+        "target": 0,
+        "weight": -80
+      },
+      {
+        "tick": 25,
+        "target": 0,
+        "weight": 20
+      },
+      {
+        "tick": 26,
+        "target": 0,
+        "weight": -45
+      },
+      {
+        "tick": 26,
+        "target": 0,
+        "weight": 65
+      },
+      {
+        "tick": 26,
+        "target": 5,
+        "weight": -80
+      },
+      {
+        "tick": 27,
+        "target": 6,
+        "weight": 40
+      },
+      {
+        "tick": 28,
+        "target": 4,
+        "weight": 40
+      },
+      {
+        "tick": 28,
+        "target": 4,
+        "weight": 40
+      },
+      {
+        "tick": 28,
+        "target": 3,
+        "weight": -45
+      },
+      {
+        "tick": 28,
+        "target": 5,
+        "weight": -45
+      },
+      {
+        "tick": 29,
+        "target": 4,
+        "weight": 40
+      },
+      {
+        "tick": 29,
+        "target": 1,
+        "weight": 20
+      },
+      {
+        "tick": 29,
+        "target": 0,
+        "weight": 65
+      },
+      {
+        "tick": 29,
+        "target": 2,
+        "weight": 40
+      },
+      {
+        "tick": 30,
+        "target": 3,
+        "weight": 65
+      },
+      {
+        "tick": 30,
+        "target": 2,
+        "weight": 65
+      },
+      {
+        "tick": 30,
+        "target": 1,
+        "weight": 40
+      },
+      {
+        "tick": 31,
+        "target": 1,
+        "weight": 20
+      },
+      {
+        "tick": 31,
+        "target": 4,
+        "weight": 65
+      },
+      {
+        "tick": 32,
+        "target": 5,
+        "weight": 40
+      },
+      {
+        "tick": 32,
+        "target": 1,
+        "weight": 20
+      },
+      {
+        "tick": 33,
+        "target": 6,
+        "weight": -80
+      },
+      {
+        "tick": 33,
+        "target": 4,
+        "weight": 65
+      },
+      {
+        "tick": 33,
+        "target": 5,
+        "weight": -80
+      },
+      {
+        "tick": 34,
+        "target": 1,
+        "weight": 20
+      },
+      {
+        "tick": 34,
+        "target": 7,
+        "weight": 65
+      },
+      {
+        "tick": 34,
+        "target": 3,
+        "weight": 65
+      },
+      {
+        "tick": 35,
+        "target": 7,
+        "weight": 65
+      }
+    ]
+  },
+  "quotes": [
+    {
+      "tick": 0,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 1002,
+          "ask": 1009
+        },
+        {
+          "source": 1,
+          "bid": 993,
+          "ask": 994
+        },
+        {
+          "source": 2,
+          "bid": 996,
+          "ask": 1000
+        }
+      ]
+    },
+    {
+      "tick": 1,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 996,
+          "ask": 1000
+        },
+        {
+          "source": 1,
+          "bid": 997,
+          "ask": 1000
+        },
+        {
+          "source": 2,
+          "bid": 990,
+          "ask": 994
+        }
+      ]
+    },
+    {
+      "tick": 2,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 987,
+          "ask": 997
+        },
+        {
+          "source": 1,
+          "bid": 996,
+          "ask": 1006
+        },
+        {
+          "source": 2,
+          "bid": 993,
+          "ask": 1000
+        }
+      ]
+    },
+    {
+      "tick": 3,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 997,
+          "ask": 1003
+        },
+        {
+          "source": 1,
+          "bid": 990,
+          "ask": 997
+        },
+        {
+          "source": 2,
+          "bid": 996,
+          "ask": 1002
+        }
+      ]
+    },
+    {
+      "tick": 4,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 993,
+          "ask": 1003
+        },
+        {
+          "source": 1,
+          "bid": 987,
+          "ask": 994
+        },
+        {
+          "source": 2,
+          "bid": 995,
+          "ask": 1002
+        }
+      ]
+    },
+    {
+      "tick": 5,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 986,
+          "ask": 991
+        },
+        {
+          "source": 1,
+          "bid": 994,
+          "ask": 998
+        },
+        {
+          "source": 2,
+          "bid": 992,
+          "ask": 997
+        }
+      ]
+    },
+    {
+      "tick": 6,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 986,
+          "ask": 992
+        },
+        {
+          "source": 1,
+          "bid": 987,
+          "ask": 994
+        },
+        {
+          "source": 2,
+          "bid": 995,
+          "ask": 1000
+        }
+      ]
+    },
+    {
+      "tick": 7,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 983,
+          "ask": 990
+        },
+        {
+          "source": 1,
+          "bid": 993,
+          "ask": 999
+        },
+        {
+          "source": 2,
+          "bid": 989,
+          "ask": 996
+        }
+      ]
+    },
+    {
+      "tick": 8,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 982,
+          "ask": 983
+        },
+        {
+          "source": 1,
+          "bid": 990,
+          "ask": 996
+        },
+        {
+          "source": 2,
+          "bid": 989,
+          "ask": 990
+        }
+      ]
+    },
+    {
+      "tick": 9,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 991,
+          "ask": 994
+        },
+        {
+          "source": 1,
+          "bid": 990,
+          "ask": 993
+        },
+        {
+          "source": 2,
+          "bid": 993,
+          "ask": 994
+        }
+      ]
+    },
+    {
+      "tick": 10,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 989,
+          "ask": 994
+        },
+        {
+          "source": 1,
+          "bid": 987,
+          "ask": 988
+        },
+        {
+          "source": 2,
+          "bid": 987,
+          "ask": 993
+        }
+      ]
+    },
+    {
+      "tick": 11,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 982,
+          "ask": 992
+        },
+        {
+          "source": 1,
+          "bid": 986,
+          "ask": 995
+        },
+        {
+          "source": 2,
+          "bid": 989,
+          "ask": 1002
+        }
+      ]
+    },
+    {
+      "tick": 12,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 985,
+          "ask": 993
+        },
+        {
+          "source": 1,
+          "bid": 981,
+          "ask": 989
+        },
+        {
+          "source": 2,
+          "bid": 977,
+          "ask": 988
+        }
+      ]
+    },
+    {
+      "tick": 13,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 981,
+          "ask": 996
+        },
+        {
+          "source": 1,
+          "bid": 978,
+          "ask": 987
+        },
+        {
+          "source": 2,
+          "bid": 977,
+          "ask": 987
+        }
+      ]
+    },
+    {
+      "tick": 14,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 988,
+          "ask": 1001
+        },
+        {
+          "source": 1,
+          "bid": 985,
+          "ask": 992
+        },
+        {
+          "source": 2,
+          "bid": 984,
+          "ask": 995
+        }
+      ]
+    },
+    {
+      "tick": 15,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 979,
+          "ask": 986
+        },
+        {
+          "source": 1,
+          "bid": 982,
+          "ask": 990
+        },
+        {
+          "source": 2,
+          "bid": 982,
+          "ask": 988
+        }
+      ]
+    },
+    {
+      "tick": 16,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 984,
+          "ask": 990
+        },
+        {
+          "source": 1,
+          "bid": 988,
+          "ask": 996
+        },
+        {
+          "source": 2,
+          "bid": 989,
+          "ask": 991
+        }
+      ]
+    },
+    {
+      "tick": 17,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 982,
+          "ask": 994
+        },
+        {
+          "source": 1,
+          "bid": 989,
+          "ask": 995
+        },
+        {
+          "source": 2,
+          "bid": 983,
+          "ask": 995
+        }
+      ]
+    },
+    {
+      "tick": 18,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 982,
+          "ask": 986
+        },
+        {
+          "source": 1,
+          "bid": 979,
+          "ask": 983
+        },
+        {
+          "source": 2,
+          "bid": 984,
+          "ask": 986
+        }
+      ]
+    },
+    {
+      "tick": 19,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 989,
+          "ask": 996
+        },
+        {
+          "source": 1,
+          "bid": 982,
+          "ask": 986
+        },
+        {
+          "source": 2,
+          "bid": 984,
+          "ask": 991
+        }
+      ]
+    },
+    {
+      "tick": 20,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 981,
+          "ask": 984
+        },
+        {
+          "source": 1,
+          "bid": 986,
+          "ask": 988
+        },
+        {
+          "source": 2,
+          "bid": 986,
+          "ask": 987
+        }
+      ]
+    },
+    {
+      "tick": 21,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 988,
+          "ask": 994
+        },
+        {
+          "source": 1,
+          "bid": 985,
+          "ask": 991
+        },
+        {
+          "source": 2,
+          "bid": 981,
+          "ask": 988
+        }
+      ]
+    },
+    {
+      "tick": 22,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 983,
+          "ask": 990
+        },
+        {
+          "source": 1,
+          "bid": 985,
+          "ask": 989
+        },
+        {
+          "source": 2,
+          "bid": 984,
+          "ask": 990
+        }
+      ]
+    },
+    {
+      "tick": 23,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 982,
+          "ask": 992
+        },
+        {
+          "source": 1,
+          "bid": 983,
+          "ask": 992
+        },
+        {
+          "source": 2,
+          "bid": 979,
+          "ask": 988
+        }
+      ]
+    },
+    {
+      "tick": 24,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 979,
+          "ask": 981
+        },
+        {
+          "source": 1,
+          "bid": 985,
+          "ask": 992
+        },
+        {
+          "source": 2,
+          "bid": 979,
+          "ask": 983
+        }
+      ]
+    },
+    {
+      "tick": 25,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 977,
+          "ask": 985
+        },
+        {
+          "source": 1,
+          "bid": 981,
+          "ask": 992
+        },
+        {
+          "source": 2,
+          "bid": 981,
+          "ask": 987
+        }
+      ]
+    },
+    {
+      "tick": 26,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 978,
+          "ask": 983
+        },
+        {
+          "source": 1,
+          "bid": 978,
+          "ask": 983
+        },
+        {
+          "source": 2,
+          "bid": 977,
+          "ask": 982
+        }
+      ]
+    },
+    {
+      "tick": 27,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 983,
+          "ask": 991
+        },
+        {
+          "source": 1,
+          "bid": 985,
+          "ask": 992
+        },
+        {
+          "source": 2,
+          "bid": 980,
+          "ask": 984
+        }
+      ]
+    },
+    {
+      "tick": 28,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 976,
+          "ask": 980
+        },
+        {
+          "source": 1,
+          "bid": 975,
+          "ask": 978
+        },
+        {
+          "source": 2,
+          "bid": 980,
+          "ask": 983
+        }
+      ]
+    },
+    {
+      "tick": 29,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 981,
+          "ask": 992
+        },
+        {
+          "source": 1,
+          "bid": 974,
+          "ask": 983
+        },
+        {
+          "source": 2,
+          "bid": 979,
+          "ask": 985
+        }
+      ]
+    },
+    {
+      "tick": 30,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 975,
+          "ask": 983
+        },
+        {
+          "source": 1,
+          "bid": 974,
+          "ask": 979
+        },
+        {
+          "source": 2,
+          "bid": 978,
+          "ask": 986
+        }
+      ]
+    },
+    {
+      "tick": 31,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 979,
+          "ask": 982
+        },
+        {
+          "source": 1,
+          "bid": 977,
+          "ask": 983
+        },
+        {
+          "source": 2,
+          "bid": 984,
+          "ask": 989
+        }
+      ]
+    },
+    {
+      "tick": 32,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 981,
+          "ask": 992
+        },
+        {
+          "source": 1,
+          "bid": 976,
+          "ask": 984
+        },
+        {
+          "source": 2,
+          "bid": 975,
+          "ask": 980
+        }
+      ]
+    },
+    {
+      "tick": 33,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 973,
+          "ask": 983
+        },
+        {
+          "source": 1,
+          "bid": 977,
+          "ask": 988
+        },
+        {
+          "source": 2,
+          "bid": 980,
+          "ask": 988
+        }
+      ]
+    },
+    {
+      "tick": 34,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 977,
+          "ask": 983
+        },
+        {
+          "source": 1,
+          "bid": 971,
+          "ask": 973
+        },
+        {
+          "source": 2,
+          "bid": 976,
+          "ask": 979
+        }
+      ]
+    },
+    {
+      "tick": 35,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 975,
+          "ask": 977
+        },
+        {
+          "source": 1,
+          "bid": 978,
+          "ask": 980
+        },
+        {
+          "source": 2,
+          "bid": 975,
+          "ask": 980
+        }
+      ]
+    },
+    {
+      "tick": 36,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 976,
+          "ask": 981
+        },
+        {
+          "source": 1,
+          "bid": 980,
+          "ask": 985
+        },
+        {
+          "source": 2,
+          "bid": 974,
+          "ask": 975
+        }
+      ]
+    },
+    {
+      "tick": 37,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 979,
+          "ask": 991
+        },
+        {
+          "source": 1,
+          "bid": 976,
+          "ask": 987
+        },
+        {
+          "source": 2,
+          "bid": 975,
+          "ask": 988
+        }
+      ]
+    },
+    {
+      "tick": 38,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 978,
+          "ask": 985
+        },
+        {
+          "source": 1,
+          "bid": 976,
+          "ask": 982
+        },
+        {
+          "source": 2,
+          "bid": 980,
+          "ask": 988
+        }
+      ]
+    },
+    {
+      "tick": 39,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 974,
+          "ask": 980
+        },
+        {
+          "source": 1,
+          "bid": 976,
+          "ask": 983
+        },
+        {
+          "source": 2,
+          "bid": 974,
+          "ask": 979
+        }
+      ]
+    },
+    {
+      "tick": 40,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 975,
+          "ask": 983
+        },
+        {
+          "source": 1,
+          "bid": 971,
+          "ask": 976
+        },
+        {
+          "source": 2,
+          "bid": 980,
+          "ask": 984
+        }
+      ]
+    },
+    {
+      "tick": 41,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 976,
+          "ask": 989
+        },
+        {
+          "source": 1,
+          "bid": 974,
+          "ask": 988
+        },
+        {
+          "source": 2,
+          "bid": 973,
+          "ask": 986
+        }
+      ]
+    },
+    {
+      "tick": 42,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 970,
+          "ask": 977
+        },
+        {
+          "source": 1,
+          "bid": 974,
+          "ask": 981
+        },
+        {
+          "source": 2,
+          "bid": 972,
+          "ask": 979
+        }
+      ]
+    },
+    {
+      "tick": 43,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 965,
+          "ask": 970
+        },
+        {
+          "source": 1,
+          "bid": 965,
+          "ask": 971
+        },
+        {
+          "source": 2,
+          "bid": 963,
+          "ask": 973
+        }
+      ]
+    },
+    {
+      "tick": 44,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 962,
+          "ask": 969
+        },
+        {
+          "source": 1,
+          "bid": 967,
+          "ask": 977
+        },
+        {
+          "source": 2,
+          "bid": 971,
+          "ask": 982
+        }
+      ]
+    },
+    {
+      "tick": 45,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 967,
+          "ask": 976
+        },
+        {
+          "source": 1,
+          "bid": 969,
+          "ask": 982
+        },
+        {
+          "source": 2,
+          "bid": 964,
+          "ask": 974
+        }
+      ]
+    },
+    {
+      "tick": 46,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 963,
+          "ask": 965
+        },
+        {
+          "source": 1,
+          "bid": 965,
+          "ask": 969
+        },
+        {
+          "source": 2,
+          "bid": 971,
+          "ask": 972
+        }
+      ]
+    },
+    {
+      "tick": 47,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 972,
+          "ask": 981
+        },
+        {
+          "source": 1,
+          "bid": 964,
+          "ask": 970
+        },
+        {
+          "source": 2,
+          "bid": 966,
+          "ask": 974
+        }
+      ]
+    },
+    {
+      "tick": 48,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 961,
+          "ask": 965
+        },
+        {
+          "source": 1,
+          "bid": 965,
+          "ask": 968
+        },
+        {
+          "source": 2,
+          "bid": 963,
+          "ask": 969
+        }
+      ]
+    },
+    {
+      "tick": 49,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 965,
+          "ask": 972
+        },
+        {
+          "source": 1,
+          "bid": 963,
+          "ask": 969
+        },
+        {
+          "source": 2,
+          "bid": 966,
+          "ask": 971
+        }
+      ]
+    },
+    {
+      "tick": 50,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 959,
+          "ask": 964
+        },
+        {
+          "source": 1,
+          "bid": 958,
+          "ask": 959
+        },
+        {
+          "source": 2,
+          "bid": 967,
+          "ask": 973
+        }
+      ]
+    },
+    {
+      "tick": 51,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 957,
+          "ask": 961
+        },
+        {
+          "source": 1,
+          "bid": 959,
+          "ask": 967
+        },
+        {
+          "source": 2,
+          "bid": 962,
+          "ask": 967
+        }
+      ]
+    },
+    {
+      "tick": 52,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 957,
+          "ask": 968
+        },
+        {
+          "source": 1,
+          "bid": 960,
+          "ask": 966
+        },
+        {
+          "source": 2,
+          "bid": 960,
+          "ask": 967
+        }
+      ]
+    },
+    {
+      "tick": 53,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 967,
+          "ask": 981
+        },
+        {
+          "source": 1,
+          "bid": 961,
+          "ask": 974
+        },
+        {
+          "source": 2,
+          "bid": 961,
+          "ask": 975
+        }
+      ]
+    },
+    {
+      "tick": 54,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 965,
+          "ask": 967
+        },
+        {
+          "source": 1,
+          "bid": 963,
+          "ask": 964
+        },
+        {
+          "source": 2,
+          "bid": 963,
+          "ask": 966
+        }
+      ]
+    },
+    {
+      "tick": 55,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 967,
+          "ask": 976
+        },
+        {
+          "source": 1,
+          "bid": 967,
+          "ask": 975
+        },
+        {
+          "source": 2,
+          "bid": 967,
+          "ask": 976
+        }
+      ]
+    },
+    {
+      "tick": 56,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 966,
+          "ask": 974
+        },
+        {
+          "source": 1,
+          "bid": 961,
+          "ask": 971
+        },
+        {
+          "source": 2,
+          "bid": 964,
+          "ask": 968
+        }
+      ]
+    },
+    {
+      "tick": 57,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 968,
+          "ask": 978
+        },
+        {
+          "source": 1,
+          "bid": 968,
+          "ask": 979
+        },
+        {
+          "source": 2,
+          "bid": 959,
+          "ask": 966
+        }
+      ]
+    },
+    {
+      "tick": 58,
+      "label": 1,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 963,
+          "ask": 973
+        },
+        {
+          "source": 1,
+          "bid": 968,
+          "ask": 984
+        },
+        {
+          "source": 2,
+          "bid": 964,
+          "ask": 980
+        }
+      ]
+    },
+    {
+      "tick": 59,
+      "label": 0,
+      "quotes": [
+        {
+          "source": 0,
+          "bid": 960,
+          "ask": 963
+        },
+        {
+          "source": 1,
+          "bid": 961,
+          "ask": 962
+        },
+        {
+          "source": 2,
+          "bid": 960,
+          "ask": 961
+        }
+      ]
+    }
+  ],
+  "orderSeed": 100001
+}

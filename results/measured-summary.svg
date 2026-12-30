@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
+<title id="title">Event Order Reliability Lab measured permutation outcomes</title>
+<desc id="desc">Sequential versus timestamp batch simulation comparisons. Neural spike decision differences 753 versus 0 out of 1472; state differences 753 versus 0. Fictional quote alert differences 735 versus 0 out of 736.</desc>
+<rect width="1280" height="620" fill="#0b181c"/>
+<g font-family="Arial, sans-serif">
+<text x="58" y="62" font-size="15" letter-spacing="3" fill="#75d9c0">CONTROLLED SYNTHETIC EXPERIMENT / FIXED SEEDS</text>
+<text x="58" y="113" font-size="39" font-weight="700" fill="#f2f0e8">Event Order Reliability Lab</text>
+<text x="58" y="142" font-size="17" fill="#b1c2c3">64 recurrent networks · 32 fictional quote streams · 23 non-reference orderings each</text>
+<rect x="58" y="180" width="350" height="315" rx="15" fill="#14262b" stroke="#3a4d50"/>
+  <text x="78" y="215" font-size="17" font-weight="700" fill="#f0ede2">NEURON SPIKE DECISIONS</text>
+  <text x="78" y="237" font-size="12" fill="#b4c4c4">Comparisons with at least one changed spike decision</text><text x="78" y="272" font-size="14" fill="#eceee5">Sequential</text>
+    <rect x="78" y="285" width="310" height="21" rx="5" fill="#304247"/>
+    <rect x="78" y="285" width="158.58016304347825" height="21" rx="5" fill="#ffbc6b"/>
+    <text x="78" y="328" font-size="20" font-weight="700" fill="#ffbc6b">51.2%</text>
+    <text x="175" y="328" font-size="13" fill="#c5d1d0">753/1472 comparisons</text><text x="78" y="372" font-size="14" fill="#eceee5">Timestamp batch</text>
+    <rect x="78" y="385" width="310" height="21" rx="5" fill="#304247"/>
+    <rect x="78" y="385" width="0" height="21" rx="5" fill="#75d9c0"/>
+    <text x="78" y="428" font-size="20" font-weight="700" fill="#75d9c0">0.0%</text>
+    <text x="175" y="428" font-size="13" fill="#c5d1d0">0/1472 comparisons</text><rect x="455" y="180" width="350" height="315" rx="15" fill="#14262b" stroke="#3a4d50"/>
+  <text x="475" y="215" font-size="17" font-weight="700" fill="#f0ede2">NEURON STATE</text>
+  <text x="475" y="237" font-size="12" fill="#b4c4c4">Comparisons with at least one changed end-of-tick state</text><text x="475" y="272" font-size="14" fill="#eceee5">Sequential</text>
+    <rect x="475" y="285" width="310" height="21" rx="5" fill="#304247"/>
+    <rect x="475" y="285" width="158.58016304347825" height="21" rx="5" fill="#ffbc6b"/>
+    <text x="475" y="328" font-size="20" font-weight="700" fill="#ffbc6b">51.2%</text>
+    <text x="572" y="328" font-size="13" fill="#c5d1d0">753/1472 comparisons</text><text x="475" y="372" font-size="14" fill="#eceee5">Timestamp batch</text>
+    <rect x="475" y="385" width="310" height="21" rx="5" fill="#304247"/>
+    <rect x="475" y="385" width="0" height="21" rx="5" fill="#75d9c0"/>
+    <text x="475" y="428" font-size="20" font-weight="700" fill="#75d9c0">0.0%</text>
+    <text x="572" y="428" font-size="13" fill="#c5d1d0">0/1472 comparisons</text><rect x="852" y="180" width="350" height="315" rx="15" fill="#14262b" stroke="#3a4d50"/>
+  <text x="872" y="215" font-size="17" font-weight="700" fill="#f0ede2">FICTIONAL QUOTE DETECTOR</text>
+  <text x="872" y="237" font-size="12" fill="#b4c4c4">Comparisons with at least one changed alert decision</text><text x="872" y="272" font-size="14" fill="#eceee5">Sequential</text>
+    <rect x="872" y="285" width="310" height="21" rx="5" fill="#304247"/>
+    <rect x="872" y="285" width="309.57880434782606" height="21" rx="5" fill="#ffbc6b"/>
+    <text x="872" y="328" font-size="20" font-weight="700" fill="#ffbc6b">99.9%</text>
+    <text x="969" y="328" font-size="13" fill="#c5d1d0">735/736 comparisons</text><text x="872" y="372" font-size="14" fill="#eceee5">Timestamp batch</text>
+    <rect x="872" y="385" width="310" height="21" rx="5" fill="#304247"/>
+    <rect x="872" y="385" width="0" height="21" rx="5" fill="#75d9c0"/>
+    <text x="872" y="428" font-size="20" font-weight="700" fill="#75d9c0">0.0%</text>
+    <text x="969" y="428" font-size="13" fill="#c5d1d0">0/736 comparisons</text>
+<text x="58" y="540" font-size="15" fill="#b1c2c3">Exact integer spiking states; within-mode permutation comparisons. Quote detector: frozen logistic model, synthetic labels.</text>
+<text x="58" y="566" font-size="15" fill="#b1c2c3">Order-invariance in this defined atomic-batch semantics is not biological validity, trading performance, or universal correctness.</text>
+</g></svg>
