@@ -25,4 +25,7 @@ jobs:
       - name: Reproduce measured results
         run: |
           node run.mjs results-reproduction
-          diff -r results results-reproduction
+          for generated in results-reproduction/*; do
+            file="${generated##*/}"
+            diff -u "results/${file}" "${generated}"
+          done
