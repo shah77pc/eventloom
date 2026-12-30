@@ -10,8 +10,7 @@ The [measured report](results/MEASURED-RESULTS.md), [summary JSON](results/summa
 
 ## Reproduce
 
-<details>
-<summary>Run the tests and regenerate results</summary>
+### Run the tests and regenerate results
 
 Requires Node.js 18+; no package installation.
 
@@ -21,8 +20,6 @@ node run.mjs results-reproduction
 ```
 
 Compare `results-reproduction/` with the included `results/` files.
-
-</details>
 
 ## Method
 
