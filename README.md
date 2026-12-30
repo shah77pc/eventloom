@@ -10,16 +10,40 @@ The [measured report](results/MEASURED-RESULTS.md), [summary JSON](results/summa
 
 ## Reproduce
 
+<details>
+<summary>Run the tests and regenerate results</summary>
+
 Requires Node.js 18+; no package installation.
 
 ```sh
 node --test lab.test.mjs
-node run.mjs results
+node run.mjs results-reproduction
 ```
 
-Use a different output directory for the second command if you want to compare generated files without replacing the included results.
+Compare `results-reproduction/` with the included `results/` files.
+
+</details>
 
 ## Method
+
+### Same-timestamp event policies
+
+```mermaid
+sequenceDiagram
+    participant E as Same-timestamp events
+    participant S as Sequential policy
+    participant B as Batch policy
+    participant R as Spike decisions
+    Note over S,B: Both start from the same state after tick leak
+    E->>S: Deliver arrivals in a chosen order
+    loop Until first spike or all arrivals
+        S->>S: Add weight and check threshold
+    end
+    S-->>R: At most one spike; ignore later arrivals after a spike
+    E->>B: Deliver the same arrivals as one group
+    B->>B: Sum weights, apply once, check threshold once
+    B-->>R: At most one spike
+```
 
 - **Spiking model:** 64 seeded networks (1000–1063), eight abstract neurons and 36 ticks each. Signed integer synapse weights have positive one-to-three-tick delays. Each tick applies `v = trunc(7*v/8)` before arrivals. A neuron can spike once per tick and resets to zero.
 - **Event policies:** sequential processing checks the threshold after each arrival, then ignores further arrivals to a neuron that spikes in that tick. Timestamp batching sums arrivals per neuron before one threshold check. Exact integer arithmetic makes the batch sum order invariant. Both policies enqueue recurrent events with the same delays and weights.
