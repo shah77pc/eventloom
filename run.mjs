@@ -119,12 +119,12 @@ function panelSvg(p,i){
 }
 const chart=`<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
 <title id="title">Event Order Reliability Lab measured permutation outcomes</title>
-<desc id="desc">Sequential versus timestamp batch simulation comparisons. Neural spike decision differences ${S.spikeDecisionDivergentComparisons} versus ${B.spikeDecisionDivergentComparisons} out of ${S.comparisons}; state differences ${S.stateDivergentComparisons} versus ${B.stateDivergentComparisons}. Fictional quote alert differences ${QS.alertDivergentComparisons} versus ${QB.alertDivergentComparisons} out of ${QS.comparisons}.</desc>
+<desc id="desc">Sequential versus timestamp batch simulation comparisons. Neural spike decision differences ${S.spikeDecisionDivergentComparisons} versus ${B.spikeDecisionDivergentComparisons} out of ${S.comparisons}; state differences ${S.stateDivergentComparisons} versus ${B.stateDivergentComparisons}. Synthetic quote alert differences ${QS.alertDivergentComparisons} versus ${QB.alertDivergentComparisons} out of ${QS.comparisons}.</desc>
 <rect width="1280" height="620" fill="#0b181c"/>
 <g font-family="Arial, sans-serif">
 <text x="58" y="62" font-size="15" letter-spacing="3" fill="#75d9c0">CONTROLLED SYNTHETIC EXPERIMENT / FIXED SEEDS</text>
 <text x="58" y="113" font-size="39" font-weight="700" fill="#f2f0e8">Event Order Reliability Lab</text>
-<text x="58" y="142" font-size="17" fill="#b1c2c3">64 recurrent networks · 32 fictional quote streams · 23 non-reference orderings each</text>
+<text x="58" y="142" font-size="17" fill="#b1c2c3">64 recurrent networks · 32 synthetic quote streams · 23 non-reference orderings each</text>
 ${panels.map(panelSvg).join('')}
 <text x="58" y="540" font-size="15" fill="#b1c2c3">Exact integer spiking states; within-mode permutation comparisons. Quote detector: frozen logistic model, synthetic labels.</text>
 <text x="58" y="566" font-size="15" fill="#b1c2c3">Order-invariance in this defined atomic-batch semantics is not biological validity, trading performance, or universal correctness.</text>
@@ -133,22 +133,22 @@ writeFileSync(join(out,'measured-summary.svg'),chart+'\n');
 
 const report=`# Measured results: Event Order Reliability Lab
 
-Protocol: 64 deterministic recurrent networks, 8 abstract neurons, 36 ticks; 24 orders (canonical plus 23 seeded permutations), each mode independently compared with its own canonical result. One same-timestamp budget allows at most one spike per neuron. Delays are positive. The fictional quote streams have 60 timestamp groups, 3 synthetic quotes per group and 32 independent held-out seeds; the logistic detector's weights were trained only on 720 independent synthetic aggregate examples.
+Protocol: 64 deterministic recurrent networks, 8 abstract neurons, 36 ticks; 24 orders (canonical plus 23 seeded permutations), each mode independently compared with its own canonical result. One same-timestamp budget allows at most one spike per neuron. Delays are positive. The synthetic quote streams have 60 timestamp groups, 3 quotes per group and 32 independently seeded held-out streams. The logistic detector was trained on 720 aggregate timestamp rows from 12 independently seeded streams; rows within a stream share a causal EMA.
 
 | Outcome | Sequential | Timestamp batch |
 | --- | ---: | ---: |
 | Neural spike decision divergence | ${S.spikeDecisionDivergentComparisons}/${S.comparisons} | ${B.spikeDecisionDivergentComparisons}/${B.comparisons} |
 | Neural state divergence | ${S.stateDivergentComparisons}/${S.comparisons} | ${B.stateDivergentComparisons}/${B.comparisons} |
 | Neural mean state MAE (abstract units) | ${S.meanStateMae.toFixed(6)} | ${B.meanStateMae.toFixed(6)} |
-| Fictional quote score divergence (epsilon 1e-12) | ${QS.scoreDivergentComparisons}/${QS.comparisons} | ${QB.scoreDivergentComparisons}/${QB.comparisons} |
-| Fictional quote alert divergence | ${QS.alertDivergentComparisons}/${QS.comparisons} | ${QB.alertDivergentComparisons}/${QB.comparisons} |
-| Fictional quote mean score MAE | ${QS.meanScoreMae.toFixed(6)} | ${QB.meanScoreMae.toFixed(6)} |
+| Synthetic quote score divergence (epsilon 1e-12) | ${QS.scoreDivergentComparisons}/${QS.comparisons} | ${QB.scoreDivergentComparisons}/${QB.comparisons} |
+| Synthetic quote alert divergence | ${QS.alertDivergentComparisons}/${QS.comparisons} | ${QB.alertDivergentComparisons}/${QB.comparisons} |
+| Synthetic quote mean score MAE | ${QS.meanScoreMae.toFixed(6)} | ${QB.meanScoreMae.toFixed(6)} |
 
 Within sequential mode, ${S.sameSpikeCountDespiteDecisionDivergence} divergent runs had the same total spike count as their reference. Canonical sequential and batch spike decisions differ in ${summary.crossSemanticsCanonical.decisionDivergent}/${summary.crossSemanticsCanonical.networks} networks. These figures separate changed trajectories from changed counts.
 
-Held-out canonical quote label agreement: aggregate ${summary.fictionalQuote.batchCanonicalCorrect}/${summary.fictionalQuote.heldOutRows}; rowwise ${summary.fictionalQuote.sequentialCanonicalCorrect}/${summary.fictionalQuote.heldOutRows}. Labels describe deliberately injected synthetic spread regimes. They are not real market conditions, price forecasting, trade signals, or trading recommendations.
+Held-out canonical quote label agreement: aggregate ${summary.fictionalQuote.batchCanonicalCorrect}/${summary.fictionalQuote.heldOutRows}; rowwise ${summary.fictionalQuote.sequentialCanonicalCorrect}/${summary.fictionalQuote.heldOutRows}. Labels describe injected synthetic spread regimes, not real-market performance. The rowwise policy reports the last quote's score after updating its EMA for each quote.
 
-No-spike-decision divergence yields null first divergent tick in JSON-style summary and blank CSV cells. Zero score or alert differences are valid observed results. The batch null hypothesis is expected by construction, not a scientific proof of biology. Permutations are sampled, except the explicitly enumerated tiny control in the tests; references and recurrent paths are permitted to diverge after their first observable state difference. All comparisons share the same external data and network configuration. In real event streams, timestamp aggregation may lose true causal information, and a different semantic policy can be appropriate. No result is claimed for sub-timestamp biological or real-market behavior.
+No spike-decision divergence yields a null first divergent tick in the summary and blank CSV cells. Zero score or alert differences are measured results. Batch invariance follows from its integer aggregation rule. Permutations are sampled except for the tiny exhaustively enumerated control. Comparisons share external inputs and initial networks; recurrent paths can diverge after their first spike difference. Timestamp aggregation can discard true causal order, so these results do not establish a universal policy for biological or market events.
 
 See the exact CSVs, summary JSON, fixed first-scenario example inputs and measured chart in this directory. Reproduction requires Node.js only.
 `;

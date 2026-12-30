@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
 <title id="title">Event Order Reliability Lab measured permutation outcomes</title>
-<desc id="desc">Sequential versus timestamp batch simulation comparisons. Neural spike decision differences 753 versus 0 out of 1472; state differences 753 versus 0. Fictional quote alert differences 735 versus 0 out of 736.</desc>
+<desc id="desc">Sequential versus timestamp batch simulation comparisons. Neural spike decision differences 753 versus 0 out of 1472; state differences 753 versus 0. Synthetic quote alert differences 735 versus 0 out of 736.</desc>
 <rect width="1280" height="620" fill="#0b181c"/>
 <g font-family="Arial, sans-serif">
 <text x="58" y="62" font-size="15" letter-spacing="3" fill="#75d9c0">CONTROLLED SYNTHETIC EXPERIMENT / FIXED SEEDS</text>
 <text x="58" y="113" font-size="39" font-weight="700" fill="#f2f0e8">Event Order Reliability Lab</text>
-<text x="58" y="142" font-size="17" fill="#b1c2c3">64 recurrent networks · 32 fictional quote streams · 23 non-reference orderings each</text>
+<text x="58" y="142" font-size="17" fill="#b1c2c3">64 recurrent networks · 32 synthetic quote streams · 23 non-reference orderings each</text>
 <rect x="58" y="180" width="350" height="315" rx="15" fill="#14262b" stroke="#3a4d50"/>
   <text x="78" y="215" font-size="17" font-weight="700" fill="#f0ede2">NEURON SPIKE DECISIONS</text>
   <text x="78" y="237" font-size="12" fill="#b4c4c4">Comparisons with at least one changed spike decision</text><text x="78" y="272" font-size="14" fill="#eceee5">Sequential</text>
